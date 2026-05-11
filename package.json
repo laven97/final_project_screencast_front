@@ -1,0 +1,46 @@
+{
+  "name": "final_project_screencast_front",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.100.9",
+    "antd": "^6.3.7",
+    "axios": "^1.16.0",
+    "clsx": "^2.1.1",
+    "cookie": "^1.1.1",
+    "form-data": "^4.0.5",
+    "formik": "^2.4.9",
+    "izitoast": "^1.4.0",
+    "modern-normalize": "^3.0.1",
+    "mongodb": "^7.2.0",
+    "next": "16.2.4",
+    "react": "19.2.4",
+    "react-datepicker": "^9.1.0",
+    "react-dom": "19.2.4",
+    "react-hot-toast": "^2.6.0",
+    "react-icons": "^5.6.0",
+    "react-loader-spinner": "^8.0.2",
+    "react-select": "^5.10.2",
+    "set-cookie-parser": "^3.1.0",
+    "swiper": "^12.1.4",
+    "tanstack": "^2.0.3",
+    "yup": "^1.7.1",
+    "zustand": "^5.0.12"
+  },
+  "devDependencies": {
+    "@types/estree": "^1.0.8",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "babel-plugin-react-compiler": "1.0.0",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.4",
+    "typescript": "^5"
+  }
+}
